@@ -1,0 +1,17 @@
+[
+  {"text": "what is the weather in Mumbai", "intent": "get_weather"},
+  {"text": "tell me today's weather", "intent": "get_weather"},
+  {"text": "weather forecast in Pune", "intent": "get_weather"},
+
+  {"text": "remind me to drink water", "intent": "set_reminder"},
+  {"text": "set a reminder for meeting", "intent": "set_reminder"},
+
+  {"text": "play music", "intent": "play_music"},
+  {"text": "play some songs", "intent": "play_music"},
+
+  {"text": "tell me a joke", "intent": "tell_joke"},
+  {"text": "make me laugh", "intent": "tell_joke"},
+
+  {"text": "what time is it", "intent": "get_time"},
+  {"text": "today's date", "intent": "get_date"}
+]
